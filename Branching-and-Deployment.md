@@ -100,7 +100,5 @@ On map.restarters.net:
 
 Make sure `develop` has latest changes from `master` for our new sprint:
 
-```
-git checkout develop
-git merge master
-```
+`git checkout develop`
+`git merge master`
