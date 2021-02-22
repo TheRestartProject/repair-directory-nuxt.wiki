@@ -84,6 +84,7 @@ git push live production
 cd /var/repo/repair-directory-nuxt.git
 npm run build
 pm2 reload 0
+```
 
 ### Smoke test
 
@@ -100,5 +101,7 @@ On map.restarters.net:
 
 Make sure `develop` has latest changes from `master` for our new sprint:
 
-`git checkout develop`
-`git merge master`
+```
+git checkout develop
+git merge master
+```
