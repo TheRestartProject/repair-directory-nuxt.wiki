@@ -88,8 +88,13 @@ pm2 reload 0
 ### Smoke test
 
 Check that these pages load:
-* http://map.restarters.net/
+* http://map.restarters.net/ 
 * http://map.restarters.net/?region=Wales
+* https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
+
+On map.restarters.net:
+* Check you can do a location/category search
+* Check you can log in to the admin section
 
 ## Tidying up
 
