@@ -87,7 +87,9 @@ pm2 reload 0
 
 ### Smoke test
 
-Check top level sections look OK. (i.e. click through Fixometer, Events, Groups sections), and anything relevant to the specific release that might need an extra look at.
+Check that these pages load:
+* http://map.restarters.net/
+* http://map.restarters.net/?region=Wales
 
 ## Tidying up
 
@@ -97,9 +99,3 @@ Make sure `develop` has latest changes from `master` for our new sprint:
 git checkout develop
 git merge master
 ```
-
-- although git flow doesn't say anything about pushing to production, it would appear as if deployments are from from master
-  - `production` exists because it is currently the only place where we check in changes to the built assets (e.g. via npm build / composer installs)
-  - ideally we remove `production`, but only after we have entirely removed built assets from the source tree
-
-- `production` branch is pushed to live environment via a git push to the `live` remote.  See Server & Deployment details for more info.
