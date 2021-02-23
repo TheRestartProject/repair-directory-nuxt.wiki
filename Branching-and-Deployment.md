@@ -86,7 +86,7 @@ npm run build
 pm2 reload 0
 ```
 
-### Smoke test
+### Smoke tests
 
 Check that these pages load:
 * https://map.restarters.net/ 
@@ -95,8 +95,13 @@ Check that these pages load:
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
 
 On map.restarters.net:
+* Check there's a sensible looking number of businesses (~150)
 * Check you can do a location/category search
-* Check you can log in to the admin section
+* Clicking a business opens that businesses card
+* Clicking the business website opens the business in a new tab
+* Sharing and navigating to the shared link for a search prefilters to those results
+* Sharing and navigating to the business link shows the business in question
+* Check you can log in to the /admin section
 
 ## Tidying up
 
