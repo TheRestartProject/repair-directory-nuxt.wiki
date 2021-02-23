@@ -89,8 +89,8 @@ pm2 reload 0
 ### Smoke test
 
 Check that these pages load:
-* http://map.restarters.net/ 
-* http://map.restarters.net/?region=Wales
+* https://map.restarters.net/ 
+* https://map.restarters.net/?region=Wales
 * https://therestartproject.org/repairdirectory/
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
 
