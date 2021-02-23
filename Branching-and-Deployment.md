@@ -102,7 +102,7 @@ On map.restarters.net:
 * Sharing and navigating to the shared link for a search prefilters to those results
 * Sharing and navigating to the business link shows the business in question
 
-Back-end relates smoke tests are [here](https://github.com/TheRestartProject/repair-directory-nuxt/wiki/Branching-and-Deployment#smoke-tests), but probably don't need running through if changes have only been made to the front-end.
+Back-end relates smoke tests are [here](https://github.com/TheRestartProject/RepairDirectory/wiki/Branching-and-Deployment#smoke-tests), but probably don't need running through if changes have only been made to the front-end.
 
 ## Tidying up
 
