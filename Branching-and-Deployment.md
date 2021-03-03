@@ -95,7 +95,7 @@ Check that these pages load:
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
 
 On map.restarters.net:
-* Check there's a sensible looking number of businesses (~150)
+* Check the number of displayed businesses matches the number of businesses that are 'Published' in the back-end
 * Check you can do a location/category search
 * Clicking a business opens that businesses card
 * Clicking the business website opens the business in a new tab
