@@ -94,7 +94,7 @@ Check that these pages load:
 * https://therestartproject.org/repairdirectory/
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
 
-On map.restarters.net:
+On https://therestartproject.org/repairdirectory:
 * Check the number of displayed businesses matches the number of businesses that are 'Published' in the back-end
 * Check you can do a location/category search
 * Clicking a business opens that businesses card
