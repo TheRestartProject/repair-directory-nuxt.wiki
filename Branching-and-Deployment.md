@@ -90,7 +90,7 @@ pm2 reload 0
 
 Check that these pages load:
 * https://map.restarters.net/ 
-* https://map.restarters.net/?region=Wales
+* https://map.restarters.net/?rp_region=Wales
 * https://therestartproject.org/repairdirectory/
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
 
