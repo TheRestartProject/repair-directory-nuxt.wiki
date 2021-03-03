@@ -99,8 +99,8 @@ On https://therestartproject.org/repairdirectory:
 * Check you can do a location/category search
 * Clicking a business opens that businesses card
 * Clicking the business website opens the business in a new tab
-* Sharing and navigating to the shared link for a search prefilters to those results
-* Sharing and navigating to the business link shows the business in question
+* Sharing and navigating to the shared link for a search loads the correct site and prefilters to those results
+* Sharing and navigating to the business link loads the correct site and and shows the business in question
 
 Back-end relates smoke tests are [here](https://github.com/TheRestartProject/RepairDirectory/wiki/Branching-and-Deployment#smoke-tests), but probably don't need running through if changes have only been made to the front-end.
 
