@@ -64,6 +64,7 @@ git push live production
 
 ```
 cd /var/repo/repair-directory-nuxt.git
+git pull
 npm run build
 pm2 reload 0
 ```
