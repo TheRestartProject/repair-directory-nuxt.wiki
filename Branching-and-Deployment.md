@@ -37,7 +37,10 @@ We do hotfix branches direct into master for this.  When done, merge into develo
 
 
 ```
+git checkout develop
+git pull
 git checkout master
+git pull
 git merge develop
 git push origin master
 ```
@@ -52,6 +55,7 @@ git remote add live ssh://restarters/var/repo/repair-directory-nuxt.git
 
 ```
 git checkout production
+git pull
 git merge master
 git push live production
 ```
