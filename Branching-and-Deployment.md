@@ -43,6 +43,10 @@ git checkout master
 git pull
 git merge develop
 git push origin master
+git checkout production
+git pull
+git merge master
+git push origin production
 ```
 
 ## Pushing to production
