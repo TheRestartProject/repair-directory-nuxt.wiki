@@ -47,20 +47,7 @@ git push origin master
 
 ## Pushing to production
 
-### From local machine
-
-This assumes you've already done something like:
-
-git remote add live ssh://restarters/var/repo/repair-directory-nuxt.git
-
-```
-git checkout production
-git pull
-git merge master
-git push live production
-```
-
-### On server
+On the live server:
 
 ```
 cd /var/repo/repair-directory-nuxt.git
