@@ -57,7 +57,7 @@ On the live server:
 cd /var/repo/repair-directory-nuxt.git
 git pull
 npm run build
-pm2 reload 0
+pm2 reload all
 ```
 
 ### Smoke tests
