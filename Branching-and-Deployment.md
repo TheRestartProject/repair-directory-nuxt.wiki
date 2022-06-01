@@ -14,7 +14,7 @@ Features and bug fixes are worked on on branches, and submitted via pull request
 
 If you have write access to the repo.
 
-- Developer creates a branch off of the `develop` branch.
+- Developer creates a branch off of the `develop` branch (or for Reuse Directory, `develop-reuse` and merge from `develop` to pick up any changes).
 - Naming
   - begins with the name of the story in Jira, e.g REP-1234, following by an underscore, following by short text reasonably indicative of which issue it relates to, in plain English.  
   - e.g. `REP-1346_safari-timepicker`
