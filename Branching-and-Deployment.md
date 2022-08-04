@@ -67,6 +67,7 @@ Check that these pages load:
 * https://map.restarters.net/?rd_region=Wales&rd_language=cy
 * https://therestartproject.org/repairdirectory/
 * https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
+* https://westlondonwaste.gov.uk/electrical-repair-service-directory
 
 On https://therestartproject.org/repairdirectory:
 * Check the number of displayed businesses matches the number of businesses that are 'Published' in the back-end
